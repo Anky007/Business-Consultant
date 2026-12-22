@@ -128,6 +128,35 @@ export const cases: CaseStudy[] = [
       "70% GTM strategies contributing to monthly revenue stream",
     ],
   },
+  {
+    slug: "lexibridge-therapy",
+    brand: "Lexibridge Therapy",
+    type: "Healthcare · Dubai",
+    result: "Meta, Google, TikTok & ChatGPT Ads + WhatsApp automation + CRM to improve lead quality and bookings.",
+    eyebrow: "Healthcare · Dubai",
+    subtitle: "Combining paid ads, WhatsApp automation, AI and CRM to turn enquiries into booked appointments.",
+    tags: ["Meta Ads", "Google Ads", "TikTok Ads", "ChatGPT Ads", "WhatsApp Flows", "CRM"],
+    metrics: [
+      { val: "33%", label: "Lower cost per qualified lead" },
+      { val: "50%", label: "Lower cost per booked appointment" },
+    ],
+    challenge: "A leader in its field needed more qualified leads and bookings, not just a busier inbox.",
+    what: "Set up WhatsApp automations with AI, made the CRM the source of truth for every lead, and fed lead quality back to each ad channel.",
+    fill: [],
+  },
+  {
+    slug: "steadfast-digital",
+    brand: "Steadfast Digital",
+    type: "Marketing Agency · Dubai",
+    result: "Meta and TikTok Ads with WhatsApp journeys to build an online presence from the ground up.",
+    eyebrow: "Marketing Agency · Dubai",
+    subtitle: "Building an online presence from the ground up through Meta and TikTok Ads and WhatsApp journeys.",
+    tags: ["Meta Ads", "TikTok Ads", "WhatsApp Journeys"],
+    metrics: [],
+    challenge: "Building an online presence from the ground up.",
+    what: "Used Meta and TikTok Ads alongside WhatsApp journeys to establish the agency's online presence.",
+    fill: [],
+  },
 ];
 
 export const getCase = (slug: string) => cases.find((c) => c.slug === slug);

@@ -58,38 +58,40 @@ const CaseStudy = () => {
 
           <hr className="border-t border-[#1a1a1a]/10 my-10" />
 
-          {/* Key results — gradient card */}
-          <div className="relative rounded-[28px] p-[2px] mb-12 shadow-[0_20px_60px_-20px_rgba(80,120,200,0.35)]"
-               style={{ background: "linear-gradient(160deg, #cfe0ff 0%, #e8efff 35%, #fdf2e4 70%, #f5d9bf 100%)" }}>
-            <div className="rounded-[26px] bg-white p-7 md:p-9">
-              <h3 className="text-[20px] md:text-[22px] font-bold tracking-tight mb-1" style={{ fontFamily: HEADING_FONT }}>
-                Key results
-              </h3>
-              <p className="text-[13px] text-[#6b6b6b] mb-6">Performance snapshot from the engagement.</p>
-              <div className="h-px bg-[#1a1a1a]/8 mb-6" />
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
-                {c.metrics.map((m, i) => {
-                  const Icon = [TrendingUp, BarChart3, Wallet, PieChart][i % 4];
-                  return (
-                    <div key={m.label} className="flex items-center gap-4">
-                      <div className="shrink-0 h-12 w-12 rounded-full bg-[#f1efe9] flex items-center justify-center">
-                        <Icon className="h-5 w-5 text-[#1a1a1a]" strokeWidth={1.75} />
-                      </div>
-                      <div className="min-w-0">
-                        <div className="text-[26px] md:text-[28px] font-black tracking-tight leading-none" style={{ fontFamily: HEADING_FONT }}>
-                          {m.val}
+          {c.metrics.length > 0 && (
+            <>
+              {/* Key results — gradient card */}
+              <div className="relative rounded-[28px] p-[2px] mb-12 shadow-[0_20px_60px_-20px_rgba(80,120,200,0.35)]"
+                   style={{ background: "linear-gradient(160deg, #cfe0ff 0%, #e8efff 35%, #fdf2e4 70%, #f5d9bf 100%)" }}>
+                <div className="rounded-[26px] bg-white p-7 md:p-9">
+                  <h3 className="text-[20px] md:text-[22px] font-bold tracking-tight mb-1" style={{ fontFamily: HEADING_FONT }}>
+                    Key results
+                  </h3>
+                  <p className="text-[13px] text-[#6b6b6b] mb-6">Performance snapshot from the engagement.</p>
+                  <div className="h-px bg-[#1a1a1a]/8 mb-6" />
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+                    {c.metrics.map((m, i) => {
+                      const Icon = [TrendingUp, BarChart3, Wallet, PieChart][i % 4];
+                      return (
+                        <div key={m.label} className="flex items-center gap-4">
+                          <div className="shrink-0 h-12 w-12 rounded-full bg-[#f1efe9] flex items-center justify-center">
+                            <Icon className="h-5 w-5 text-[#1a1a1a]" strokeWidth={1.75} />
+                          </div>
+                          <div className="min-w-0">
+                            <div className="text-[26px] md:text-[28px] font-black tracking-tight leading-none" style={{ fontFamily: HEADING_FONT }}>
+                              {m.val}
+                            </div>
+                            <div className="text-[13px] text-[#6b6b6b] mt-1 leading-tight">{m.label}</div>
+                          </div>
                         </div>
-                        <div className="text-[13px] text-[#6b6b6b] mt-1 leading-tight">{m.label}</div>
-                      </div>
-                    </div>
-                  );
-                })}
+                      );
+                    })}
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-
-
-          <hr className="border-t border-[#1a1a1a]/10 my-10" />
+              <hr className="border-t border-[#1a1a1a]/10 my-10" />
+            </>
+          )}
 
           <p className="text-[12px] tracking-[0.18em] uppercase text-[#6b6b6b] mb-3 font-medium">The challenge</p>
           <p className="text-[16px] text-[#3a3a3a] leading-[1.7] mb-8 max-w-[720px]">{c.challenge}</p>
@@ -97,33 +99,37 @@ const CaseStudy = () => {
           <p className="text-[12px] tracking-[0.18em] uppercase text-[#6b6b6b] mb-3 font-medium">What I did</p>
           <p className="text-[16px] text-[#3a3a3a] leading-[1.7] mb-8 max-w-[720px]">{c.what}</p>
 
-          <p className="text-[12px] tracking-[0.18em] uppercase text-[#6b6b6b] mb-4 font-medium">MEASURABLE GROWTH</p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-12">
-            {c.fill.map((f) => {
-              const match = f.trim().match(/^(#?[\d.,]+\s*(?:[xX%×])?)\s*(.*)$/);
-              const stat = match ? match[1].trim() : "";
-              const rest = match ? match[2].trim() : f.trim();
-              return (
-                <div
-                  key={f}
-                  className="group relative overflow-hidden rounded-2xl bg-white/70 backdrop-blur-sm border border-[#1a1a1a]/10 px-5 py-4 flex items-baseline gap-4 hover:border-[#1a1a1a]/25 hover:shadow-[0_8px_24px_-12px_rgba(80,120,200,0.3)] transition-all"
-                >
-                  {stat && (
-                    <span
-                      className="shrink-0 text-[28px] md:text-[34px] font-black tracking-[-0.03em] leading-none bg-clip-text text-transparent"
-                      style={{
-                        fontFamily: HEADING_FONT,
-                        backgroundImage: "linear-gradient(135deg, #1a1a1a 0%, #4a6cf7 100%)",
-                      }}
+          {c.fill.length > 0 && (
+            <>
+              <p className="text-[12px] tracking-[0.18em] uppercase text-[#6b6b6b] mb-4 font-medium">MEASURABLE GROWTH</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-12">
+                {c.fill.map((f) => {
+                  const match = f.trim().match(/^(#?[\d.,]+\s*(?:[xX%×])?)\s*(.*)$/);
+                  const stat = match ? match[1].trim() : "";
+                  const rest = match ? match[2].trim() : f.trim();
+                  return (
+                    <div
+                      key={f}
+                      className="group relative overflow-hidden rounded-2xl bg-white/70 backdrop-blur-sm border border-[#1a1a1a]/10 px-5 py-4 flex items-baseline gap-4 hover:border-[#1a1a1a]/25 hover:shadow-[0_8px_24px_-12px_rgba(80,120,200,0.3)] transition-all"
                     >
-                      {stat}
-                    </span>
-                  )}
-                  <span className="text-[14px] md:text-[15px] text-[#3a3a3a] leading-snug">{rest || f}</span>
-                </div>
-              );
-            })}
-          </div>
+                      {stat && (
+                        <span
+                          className="shrink-0 text-[28px] md:text-[34px] font-black tracking-[-0.03em] leading-none bg-clip-text text-transparent"
+                          style={{
+                            fontFamily: HEADING_FONT,
+                            backgroundImage: "linear-gradient(135deg, #1a1a1a 0%, #4a6cf7 100%)",
+                          }}
+                        >
+                          {stat}
+                        </span>
+                      )}
+                      <span className="text-[14px] md:text-[15px] text-[#3a3a3a] leading-snug">{rest || f}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </>
+          )}
 
           <hr className="border-t border-[#1a1a1a]/10 my-10" />
 
