@@ -126,7 +126,7 @@ const Index = () => {
           </h2>
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {work.map((w) => {
-              const topMetrics = w.metrics.filter((m) => m.val.toLowerCase() !== "fill in").slice(0, 3);
+              const topMetrics = w.metrics.filter((m) => !["fill in", "add value"].includes(m.val.toLowerCase())).slice(0, 3);
               return (
                 <Link
                   key={w.slug}

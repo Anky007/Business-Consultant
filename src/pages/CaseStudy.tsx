@@ -104,7 +104,7 @@ const CaseStudy = () => {
               <p className="text-[12px] tracking-[0.18em] uppercase text-[#6b6b6b] mb-4 font-medium">MEASURABLE GROWTH</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-12">
                 {c.fill.map((f) => {
-                  const match = f.trim().match(/^(#?[\d.,]+\s*(?:[xX%×])?)\s*(.*)$/);
+                  const match = f.trim().match(/^(Add value|#?[\d.,]+\s*(?:[xX%×])?)(?:\s*[—-]\s*|\s+)?(.*)$/i);
                   const stat = match ? match[1].trim() : "";
                   const rest = match ? match[2].trim() : f.trim();
                   return (

@@ -139,10 +139,19 @@ export const cases: CaseStudy[] = [
     metrics: [
       { val: "33%", label: "Lower cost per qualified lead" },
       { val: "50%", label: "Lower cost per booked appointment" },
+      { val: "Add value", label: "Lead-to-qualified rate" },
+      { val: "Add value", label: "Qualified-to-booked rate" },
     ],
     challenge: "A leader in its field needed more qualified leads and bookings, not just a busier inbox.",
     what: "Set up WhatsApp automations with AI, made the CRM the source of truth for every lead, and fed lead quality back to each ad channel.",
-    fill: [],
+    fill: [
+      "Add value — increase in qualified leads",
+      "Add value — increase in booked appointments",
+      "Add value — appointment show-up rate",
+      "Add value — faster first response",
+      "Add value — decrease in unqualified leads",
+      "Add value — click-through rate",
+    ],
   },
   {
     slug: "steadfast-digital",
@@ -152,10 +161,14 @@ export const cases: CaseStudy[] = [
     eyebrow: "Marketing Agency · Dubai",
     subtitle: "Building an online presence from the ground up through Meta and TikTok Ads and WhatsApp journeys.",
     tags: ["Meta Ads", "TikTok Ads", "WhatsApp Journeys"],
-    metrics: [],
+    metrics: [
+      { val: "Add value", label: "Reach growth" },
+      { val: "Add value", label: "Click-through rate" },
+      { val: "Add value", label: "Lead-to-qualified rate" },
+    ],
     challenge: "Building an online presence from the ground up.",
     what: "Used Meta and TikTok Ads alongside WhatsApp journeys to establish the agency's online presence.",
-    fill: [],
+    fill: ["Add value — add measurable growth details here"],
   },
 ];
 
