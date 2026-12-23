@@ -160,7 +160,7 @@ export const cases: CaseStudy[] = [
     result: "Meta and TikTok Ads with WhatsApp journeys to build an online presence from the ground up.",
     eyebrow: "Marketing Agency · Dubai",
     subtitle: "Building an online presence from the ground up through Meta and TikTok Ads and WhatsApp journeys.",
-    tags: ["Meta Ads", "TikTok Ads", "WhatsApp Journeys"],
+    tags: ["Meta Ads", "TikTok Ads", "WhatsApp Automations"],
     metrics: [
       { val: "Add value", label: "Reach growth" },
       { val: "Add value", label: "Click-through rate" },
