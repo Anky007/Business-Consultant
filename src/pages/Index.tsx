@@ -15,9 +15,9 @@ const services = [
     tags: ["WhatsApp flows", "Cart recovery", "COD confirmation", "Klaviyo"],
   },
   {
-    title: "Meta, Google, YouTube & Pinterest Ads",
+    title: "Performance Marketing",
     desc: "Full-funnel paid media — creative strategy, campaign setup, ongoing optimisation, and scaling to 4–6× ROAS.",
-    tags: ["Meta Ads", "Google Ads", "YouTube", "Pinterest"],
+    tags: ["Meta Ads", "Google Ads", "TikTok Ads", "YouTube", "Pinterest"],
   },
   {
     title: "Marketplace Management",
@@ -103,7 +103,7 @@ const Index = () => {
           </h2>
           <div className="grid gap-5 md:grid-cols-2">
             {services.map((s) => (
-              <div key={s.title} className="bg-white/60 backdrop-blur-sm border border-[#1a1a1a]/10 rounded-3xl px-7 py-7">
+              <div key={s.title} className="bg-white border border-[#1a1a1a] rounded-[5px] shadow-[5px_5px_0_#1a1a1a] px-7 py-7">
                 <p className="text-[20px] font-bold mb-2 tracking-tight" style={{ fontFamily: HEADING_FONT }}>{s.title}</p>
                 <p className="text-[15px] text-[#5a5a5a] leading-[1.6] m-0">{s.desc}</p>
                 <div className="flex flex-wrap gap-2 mt-4">
