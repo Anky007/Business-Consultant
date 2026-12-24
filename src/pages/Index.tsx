@@ -5,6 +5,11 @@ import { cases as work } from "@/data/cases";
 
 const services = [
   {
+    title: "Performance Marketing",
+    desc: "Full-funnel paid media — creative strategy, campaign setup, ongoing optimisation, and scaling to 4–6× ROAS.",
+    tags: ["Meta Ads", "Google Ads", "TikTok Ads", "YouTube", "Pinterest"],
+  },
+  {
     title: "Shopify Development & CRO",
     desc: "Store builds, theme customisation, and conversion rate optimisation that turn browsers into buyers.",
     tags: ["Shopify", "Landing pages", "A/B testing"],
@@ -13,11 +18,6 @@ const services = [
     title: "WhatsApp & Email Automation",
     desc: "COD confirmation flows, cart recovery, and customer support automation that reduce RTO and boost retention.",
     tags: ["WhatsApp flows", "Cart recovery", "COD confirmation", "Klaviyo"],
-  },
-  {
-    title: "Performance Marketing",
-    desc: "Full-funnel paid media — creative strategy, campaign setup, ongoing optimisation, and scaling to 4–6× ROAS.",
-    tags: ["Meta Ads", "Google Ads", "TikTok Ads", "YouTube", "Pinterest"],
   },
   {
     title: "Marketplace Management",
