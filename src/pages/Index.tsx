@@ -30,7 +30,7 @@ const stats = [
   { val: "8+", label: "Years in growth strategy\u00a0" },
   { val: "50→5K+", label: "Orders/month scaled" },
   { val: "4–6×", label: "ROAS on paid campaigns" },
-  { val: "₹60Cr", label: "Monthly ad spend managed" },
+  { val: "₹6M", label: "Monthly ad spend managed" },
 ];
 
 const CALENDLY = "https://calendly.com/ankita-anshu12/30min";
