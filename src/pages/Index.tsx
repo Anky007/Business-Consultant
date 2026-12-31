@@ -12,7 +12,7 @@ const services = [
   {
     title: "Web Development & CRO",
     desc: "Website and store builds, theme customisation, and conversion rate optimisation that turn browsers into customers.",
-    tags: ["Shopify", "WordPress", "Wix", "Landing pages", "A/B testing"],
+    tags: ["Shopify", "WordPress", "Wix", "Landing pages", "A/B testing", "On-page SEO"],
   },
   {
     title: "WhatsApp & Email Automation",
