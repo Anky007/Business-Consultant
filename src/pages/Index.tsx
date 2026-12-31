@@ -71,7 +71,7 @@ const Index = () => {
             Turn your D2C brand into a scalable revenue machine.
           </h1>
           <p className="text-[16px] md:text-[18px] text-[#5a5a5a] leading-[1.5] max-w-[640px] mx-auto mb-8">
-            From Shopify CRO, to marketplace expansion, I help Indian D2C brands build the growth infrastructure that takes them from chaos to consistent scale.
+            From first click to repeat purchase, I optimise your full funnel and build the growth engine that takes brands from chaos to scale.
           </p>
           <div className="flex items-center gap-4 flex-wrap justify-center">
             <a href={CALENDLY} target="_blank" rel="noopener noreferrer" className="btn-pill-primary">
